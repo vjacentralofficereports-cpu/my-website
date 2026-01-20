@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Steps Pre-School</title>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #333;
+      padding: 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .box {
+      background-color: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 15px;
+      background-color: #004080;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0;
+      box-sizing: border-box;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="images/logo.png" alt="School Logo" width="80">
+    <h1>MY FIRST STEPS PRE-SCHOOL</h1>
+    <p>Quality Education for a Bright Future</p>
+  </header>  
+  <!-- SINGLE NAVIGATION -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#classes">Classes</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container" id="home">
+
+    <div class="box" id="about">
+      <h2>About Our School</h2>
+      <p>
+        Our school provides quality education with experienced teachers
+        in a safe and caring environment.
+      </p>
+    </div>
+
+    <div class="box" id="classes">
+      <h2>Classes Offered</h2>
+      <ul>
+        <li>Play Group</li>
+        <li>Nursery</li>
+        <li>LKG</li>
+        <li>UKG</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>School Notice</h2>
+      <p id="noticeText">Click the button to view today's notice.</p>
+      <button onclick="showNotice()">Show Notice</button>
+    </div>
+    <div class="box" id="gallery">
+      <h2>Photo Gallery</h2>
+    
+      <div class="gallery">
+        <img src="images/gallery1.jpg" alt="School Image">
+        <img src="images/gallery2.jpg" alt="School Image">
+        <img src="images/gallery3.jpg" alt="School Image">
+      </div>
+    </div>
+    
+    <div class="box" id="admissions">
+      <h2>Admissions Open</h2>
+      <p>
+        Admissions are now open for the academic year 2026–27.
+        Limited seats available.
+      </p>
+    </div>
+
+    <div class="box" id="contact">
+      <h2>Contact Us</h2>
+
+      <form onsubmit="showMessage(); return false;">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" rows="4"></textarea>
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="msg"></p>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 My First Steps Pre-School | All Rights Reserved
+  </footer>
+
+  <script>
+    function showNotice() {
+      document.getElementById("noticeText").innerHTML =
+        "📢 School reopens on Monday. Admissions open for 2026–27.";
+    }
+
+    function showMessage() {
+      document.getElementById("msg").innerHTML =
+        "✅ Thank you! We will contact you soon.";
+    }
+  </script>
+
+</body>
+</html>
